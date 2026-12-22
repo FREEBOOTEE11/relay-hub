@@ -3,7 +3,8 @@
 تطبيق أندرويد مجاني وقانوني لإدارة مشاريعك وتبديل الشغل بسلاسة بين الـ AI Agents بدون ضياع السياق أو استهلاك توكن إضافي.
 
 ## التحميل المباشر (APK)
-حمّل أحدث نسخة من قسم **[Releases](../../releases/latest)** (`RelayHub-v1.0.0.apk`).
+* **[اضغط هنا للتحميل المباشر: RelayHub-v1.0.0.apk](https://github.com/FREEBOOTEE11/relay-hub/raw/main/releases/RelayHub-v1.0.0.apk)**
+* أو من صفحة الملف: [releases/RelayHub-v1.0.0.apk](releases/RelayHub-v1.0.0.apk)
 
 * يدعم Android 7.0+ (`minSdkVersion 24`، `targetSdkVersion 36`)
 * يدعم جميع معالجات أندرويد (`arm64-v8a`, `armeabi-v7a`, `x86_64`)
